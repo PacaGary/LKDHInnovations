@@ -8,7 +8,7 @@
     { href: '/#pacagen', label: 'Pacagen', cls: 'nav-link' },
     { href: '/#reyou',   label: 'RE:YOU',  cls: 'nav-link' },
     { href: '/#stories', label: 'Stories', cls: 'nav-link' },
-    { href: '/#contact', label: 'Contact', cls: 'nav-cta'  }
+    { href: '/#contact', label: 'Join', cls: 'nav-cta'  }
   ];
 
   function renderNavLinks() {
